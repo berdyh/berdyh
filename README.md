@@ -1,38 +1,36 @@
 # Shoh Berdy
 
-Math + Electrical Engineering @ RWTH Aachen. I build tools around local coding agents, FPGA/HDL workflows, and medical-imaging software.
+I make tools around coding agents and run a clinic data management platform.
 
-## Building now
+I'm from Uzbekistan and came to software through mathematics and electrical engineering. Alongside my studies, I worked at Fraunhofer ILT on software for surgical devices. I now run Bayanmed and make ttc, a harness that runs coding agents as a team and is moving from software toward hardware design. I've also shipped smaller tools that people use.
 
-**[Bayanmed](https://bayanmed.uz)** — open MRI and CT scans in your browser and share studies through a link or QR code.
+## Bayanmed
 
-Interfaces and tools for the agents you already run. First releases in progress:
+One patient record for the whole clinic, with an assistant that listens to the visit and drafts the notes for the doctor to check and sign. [bayanmed.uz](https://bayanmed.uz)
 
-- **[Readable](https://readable.berdyh.com)** — read research papers with source-grounded answers, explanations of unfamiliar concepts, and a record of what you're learning.
-- **[Tab Organizer](https://tab-organizer.berdyh.com)** — turn open tabs into a searchable research library: capture pages, group related content, and ask questions across your sources.
-- **[Email Agent](https://email-agent.berdyh.com)** — make Gmail work your way with custom agent-powered actions, summaries, and digests. Review proposed mailbox changes before applying them.
+## Tools you can use
 
-### Accepting waitlist
+- **[Time Manager](https://time-manager.berdyh.com)**: A calmer way to see whether your day still fits. In beta.
+- **[Readable](https://readable.berdyh.com)**: Bring an arXiv paper. Read it with someone who points to the page. Free to use.
+- **[Email Agent](https://email-agent.berdyh.com)**: A second pair of eyes for a crowded inbox. It suggests the cleanup. You make the call.
+- **[Tab Organizer](https://tab-organizer.berdyh.com)**: Find the useful page in the forest of tabs. Your tabs stay on your computer.
 
-- **[TTC](https://ttc.berdyh.com)** — a three-tier coding-agent harness for planning, implementation, and independent verification, with RL optimization in development.
-- **[Time Manager](https://time-manager.berdyh.com)** — turn daily reflections into a private, goal-linked activity log. Discover patterns in how you work and choose a concrete next action.
+## Waitlist
 
-## Other projects
+- **[ttc](https://ttc.berdyh.com)**: A team harness where coding agents plan, write, and work together, moving from software into hardware design.
 
-- **Narrate** — read structured text aloud with natural pauses, stopping at diagrams, equations, and code so you can inspect them. Built for Linux / Hyprland.
-- **HDL Agent** — a verification-first FPGA/RTL assistant that repairs Verilog against simulation and synthesis checks, keeping an evidence trail for each run.
+## Open source
 
-## Selected public work
-
-- **[skill-from-docs](https://github.com/berdyh/skill-from-docs)** — gather scattered tool documentation into a source-backed bundle, ready to become a coding-agent integration skill.
-- **[Clinical transcript extraction](https://github.com/berdyh/med-recoding2structured-data)** — turn GP consultation transcripts into structured records for symptoms, medications, findings, and follow-up plans.
+- **[bridge](https://github.com/berdyh/bridge)**: A private bridge from a web app to the coding agent on your computer.
+- **[skill-from-docs](https://github.com/berdyh/skill-from-docs)**: Turn scattered documentation into a useful starting point for an agent.
+- **[Clinical transcript extraction](https://github.com/berdyh/med-recoding2structured-data)**: turn GP consultation transcripts into structured records for symptoms, medications, findings, and follow-up plans.
 
 ## Previously
 
-**Fraunhofer ILT (2022–2024):** surgical-device calibration tooling; a 3D interpolation algorithm for computing cut paths on scanned surfaces with no closed-form representation, for OCT-guided workflows; and a ~10× speedup of a ray-tracing simulator. Used in the lab.
+**Fraunhofer ILT (2022 to 2024):** Alongside my studies, I worked on software for surgical devices: scanner calibration, point-cloud tools, and a ray-tracing simulation I made about ten times faster.
 
 ## Tools
 
-Python · TypeScript · C++ · Verilog / VHDL · PyTorch · Next.js · Docker · Linux
+TypeScript · Python · Rust · C++ · Verilog / VHDL · PyTorch · Postgres · Linux
 
-[Website](https://berdyh.com) · [LinkedIn](https://www.linkedin.com/in/shoh-berd/) · [X](https://x.com/shohberd) · [GitLab](https://gitlab.com/berdyh)
+[Website](https://berdyh.com) · [Writing](https://berdyh.com/blog/) · [LinkedIn](https://www.linkedin.com/in/shoh-berd/) · [X](https://x.com/shohberd) · [GitLab](https://gitlab.com/berdyh)
